@@ -1,0 +1,108 @@
+:root{
+	--color-aqua:#00d9d9;
+	--color-titulos:#000;
+	--color-contenido: #2d2d2d;
+	--bg-header:#000;
+	--bg-footer:#222222;
+}
+body{
+	color:var(--color-contenido);
+}
+
+header{
+	background-color: var(--bg-header);
+	padding: 20px 0;
+}
+
+footer{
+	background-color: var(--bg-footer);
+	color: #888;
+	padding: 30px 0;
+	font-size: 13px;
+	font-weight: 600;
+	text-align: center;
+}
+footer p span{
+	color: var(--color-aqua);
+}
+footer #copy{
+	padding: 20px 0;
+	margin-top: 5%;
+	color: #fff;
+	border-top: 1px dashed rgba(255, 255, 255, 0.15);
+}
+
+.services, .about, .doctors, .testimonials {
+	font-family: 'Raleway', sans-serif;
+}
+
+.services h3, .about h2, .doctors h2, .doctors h3 {
+	font-family: 'Montserrat', sans-serif;
+	color: var(--color-titulos);
+}
+
+.services p, .about p, .doctors p, .testimonials p {
+	color: var(--color-contenido);
+}
+
+.services h3 {
+	font-size: 18px;
+	margin-top: 15px;
+	font-weight: 700;
+}
+
+.icon-circle {
+	width: 70px;
+	height: 70px;
+	border: 2px solid var(--color-aqua);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0 auto;
+}
+
+.icon-circle i {
+	color: var(--color-aqua);
+	font-size: 28px;
+}
+
+.about h2 {
+	font-size: 28px;
+	margin-bottom: 20px;
+}
+
+.border-aqua-left {
+	border-left: 5px solid var(--color-aqua);
+}
+
+.doctors h2 {
+	font-size: 26px;
+}
+
+.doctor-card h3 {
+	font-size: 18px;
+	margin-bottom: 5px;
+}
+
+.testimonials {
+	background-color: #F9F9F9;
+}
+
+.italic-text {
+	font-style: italic;
+}
+
+.icon-user-circle {
+	width: 50px;
+	height: 50px;
+	background-color: #ccc;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.icon-user-circle i {
+	font-size: 20px;
+}
